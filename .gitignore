@@ -1,0 +1,6 @@
+my-business/*
+!my-business/README.md
+demo/output/
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,15 @@
+{
+  "business_name": "Demo Desk Shop",
+  "product": "Wooden desk organizer",
+  "website": "https://example.com",
+  "country": "US",
+  "goal": "sales",
+  "currency": "USD",
+  "order_value": 60,
+  "profit_before_ads_percent": 40,
+  "target_cost_per_result": 18,
+  "weekly_budget": 700,
+  "facts_allowed_in_ads": ["Made of oak", "Ships in 2 days", "30-day returns"],
+  "claims_not_allowed": ["Best in the world"],
+  "special_category": "none"
+}

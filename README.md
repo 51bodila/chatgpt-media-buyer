@@ -72,8 +72,8 @@ Look only, two locks. In Codex the [example config](connect/codex-config.example
 
 ## Checked
 
-- 37 of 37 automated checks pass, including sales data with traps in it.
-- Run from start to finish in Codex with GPT-6.3 Astra and in Claude Code on the demo shop.
+- 37 of 37 automated checks pass, including messy exports, overlapping weeks and sales numbers that don't add up.
+- First setup and weekly decisions were run live in Codex with GPT-6.3 Astra and in Claude Code on the demo shop.
 - The account connection is built on Meta's own connector and its official documentation.
 
 ## What it can't do

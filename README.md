@@ -1,6 +1,6 @@
 # ChatGPT Media Buyer
 
-**Turn ChatGPT (GPT-6.3 Astra) into your Meta Ads media buyer. It does the work, you say yes or no.**
+**GPT-6.3 Astra just solved Meta Ads forever. Let your ChatGPT run your company's marketing and fire your media buyers.**
 
 It plans your campaign, studies competitors, writes the ads, reads your numbers every week and tells you what to pause, what to keep and where to add money. You make the final call and press the button. Works with Claude too.
 

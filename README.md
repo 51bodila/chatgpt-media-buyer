@@ -1,9 +1,11 @@
-<!-- hero goes here -->
+<p align="center">
+  <img alt="Astra 6.3 for meta.ads. F*ck media buyers. Your ChatGPT runs the ads. Icons of Facebook, Instagram, WhatsApp, Messenger and Threads around the title." src="assets/hero.jpg" width="100%">
+</p>
 
 <h1 align="center">ChatGPT Media Buyer</h1>
 
 <p align="center">
-  <b>GPT-6.3 Astra just solved Meta Ads forever. Let your ChatGPT run your company's marketing and fire your media buyers.</b>
+  <b>GPT-6.3 Astra just solved Meta Ads forever. Let your ChatGPT run your company's marketing and f*ck media buyers.</b>
 </p>
 
 <p align="center">

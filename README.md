@@ -68,7 +68,7 @@ The exported file is the default. The look-only connection to Meta's own connect
 
 Cost: Meta says there is no additional cost from Meta to connect, and your AI tool's own subscription terms still apply. Neither OpenAI's nor Claude's connector pages name a price. The exported file is free.
 
-Look-only is enforced by [one allow list and one block list](connect/look-only-tools.json). The agent lists the tools it sees, uses only allowed names, and stops if it cannot confirm that write tools are blocked.
+Look only, two locks. In Codex the [example config](connect/codex-config.example.toml) offers the agent read tools only. In Claude and ChatGPT the hard lock is Meta's own rule in Business Suite, which you turn on yourself. On top of that the agent follows [one allow list and one block list](connect/look-only-tools.json), and stops if it cannot confirm that write tools are blocked.
 
 ## What it can't do
 

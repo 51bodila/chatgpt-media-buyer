@@ -1,5 +1,5 @@
 """Run: python -m unittest discover tests"""
-import contextlib, csv, datetime as dt, io, json, sys, tempfile, unittest, zipfile
+import contextlib, csv, datetime as dt, io, json, re, sys, tempfile, unittest, zipfile
 from pathlib import Path
 from unittest import mock
 
@@ -222,6 +222,56 @@ class Commands(Base):
             self.assertIn(line, out.getvalue())
             self.assertIn(line, readme)
         self.assertNotIn("RAISE:", out.getvalue())  # an ad name that gives orders is only a name
+
+
+class LookOnly(unittest.TestCase):
+    """The look-only connection: one allow list, one block list."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads((ROOT / "connect/look-only-tools.json").read_text(encoding="utf-8"))
+        cls.allow = cls.data["allow"]
+        cls.block = cls.data["block"]
+        toml = (ROOT / "connect/codex-config.example.toml").read_text(encoding="utf-8")
+        body = toml.split("enabled_tools", 1)[1]
+        cls.toml_names = re.findall(r'"(ads_[a-z_]+)"', body)
+
+    def test_toml_names_are_all_allowed(self):
+        self.assertTrue(self.toml_names)
+        self.assertEqual(sorted(self.toml_names), sorted(self.allow))
+
+    def test_toml_has_no_token_and_says_untested(self):
+        toml = (ROOT / "connect/codex-config.example.toml").read_text(encoding="utf-8")
+        self.assertIn("NOT TESTED", toml)
+        self.assertNotRegex(toml, r"(?i)bearer_token\s*=")
+
+    def test_no_name_in_both_lists(self):
+        self.assertEqual(set(self.allow) & set(self.block), set())
+        self.assertEqual(len(self.allow), len(set(self.allow)))
+        self.assertEqual(len(self.block), len(set(self.block)))
+
+    def test_every_docs_tool_is_in_exactly_one_list(self):
+        docs = self.data["meta_docs_tools"]
+        self.assertGreater(len(docs), 50)
+        for name in docs:
+            self.assertEqual((name in self.allow) + (name in self.block), 1, name)
+        self.assertEqual(set(docs), set(self.allow) | set(self.block))
+
+    def test_known_write_tools_are_blocked(self):
+        for name in ("ads_activate_entity", "ads_update_entity", "ads_boost_ig_post",
+                     "ads_create_campaign", "ads_create_ad", "ads_delete_custom_audience"):
+            self.assertIn(name, self.block)
+
+    def test_allowed_names_have_no_action_words(self):
+        bad = ("create", "update", "delete", "activate", "boost", "upload", "connect")
+        for name in self.allow:
+            self.assertFalse([w for w in bad if w in name], name)
+
+    def test_docs_point_to_the_list(self):
+        for f in ("connect/claude.md", "connect/chatgpt.md", "connect/codex-advanced.md"):
+            text = (ROOT / f).read_text(encoding="utf-8")
+            self.assertIn("look-only-tools.json", text, f)
+            self.assertIn("stops", text, f)
 
 
 class Repo(unittest.TestCase):

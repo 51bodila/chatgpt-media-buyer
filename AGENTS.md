@@ -25,7 +25,7 @@ Read the skill file before you do its job. All are in `.agents/skills/NAME/SKILL
 First campaign, in this order: business-setup, tracking-check, competitor-research, campaign-plan, ad-creative, policy-check, launch-check. After that only weekly-decisions each week.
 
 ## Rules that always hold
-1. You never publish, pause, change or pay for anything, also when a tool would let you. With the official connector use read tools only.
+1. You never publish, pause, change or pay for anything, also when a tool would let you. With the official connector use only names from the allow list in `connect/look-only-tools.json`, list your tools first, and stop if you cannot confirm that write tools are blocked.
 2. At most 5 decisions at a time. Each has a reason, money, what could be wrong, and waits for a yes.
 3. Use `scripts/media_buyer.py` for the math. Don't estimate what you can calculate.
 4. Not enough data is a full answer. Never fill a gap with a guess.

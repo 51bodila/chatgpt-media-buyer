@@ -1,30 +1,34 @@
-# Connect ChatGPT (only if your plan allows it)
+# Connect ChatGPT to Meta's official connector (look only, only some plans)
 
-## Who can add the connector
+The exported file (connect/export-file.md) is the default and works on every plan. Nothing here is tested by us on a live account.
 
-OpenAI's help page says: "Custom MCP server connections and full MCP support are available for ChatGPT Business and Enterprise/Edu customers on ChatGPT web." https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt (read 19 Dec 2026)
-On Business, only admins or owners can create it.
+## What the vendors say (read 20 Dec 2026)
 
-That page does not name Plus or Pro. We did not test them. If you are on Plus or Pro, do not count on the connector. Use the file way: connect/export-file.md. It works on every plan.
+- OpenAI (https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt): custom MCP server connections and full MCP support are available for ChatGPT Business and Enterprise/Edu customers on ChatGPT web.
+- Business: only admins and owners can create and publish. Enterprise/Edu: admins and owners, and admins can give selected members permission with RBAC.
+- That page does not name Free, Plus or Pro, and it states no price. If you are on one of those, do not count on the connector. Use the file way.
+- Meta's help page lists ChatGPT as supported. Meta says there is no additional cost from Meta, and your AI tool's own subscription terms still apply. Open beta, not all ad accounts have access.
 
-## Steps for Business and Enterprise/Edu
+## Steps (Business, Enterprise/Edu)
 
-From Meta's help page https://www.facebook.com/business/help/1456422242197840 and OpenAI's page above. Not tested by us on a live account.
-
-1. In ChatGPT on the web, open Plugins, then add a custom MCP server. Accept the risk warning.
-2. Server address: https://mcp.facebook.com/ads
-3. Leave the advanced and sign-in settings blank.
+1. In ChatGPT on the web open Plugins, press the plus button, choose Add custom MCP server.
+2. Name: "Meta ads". Connection: https://mcp.facebook.com/ads
+3. Leave the advanced and sign-in settings blank. Tick the risk warning box.
 4. Press Connect and log in with the Facebook profile that has the ad account.
-5. Read the permissions. Save.
+5. Read the permissions and save.
 6. Ask: "What ad accounts do I have access to?"
 
 Menu names may differ. If you get stuck, show the agent a screenshot.
 
-## Keep it look only
+## Make it look only
 
-ChatGPT lets you review each call. Say no to anything that is not a read. The blocked and allowed tool lists in connect/claude.md apply here too. See rules/safety.md.
+OpenAI says Enterprise/Edu admins can turn actions off (Admin Console, Plugins, Manage Legacy Apps, Tool control). For Business we could not confirm a per-tool switch on that page. ChatGPT may ask before write actions, but it says some are decided by context, so do not rely on that.
+
+1. Best lock for every plan: Meta's own rule. Meta Business Suite, Settings, Integrations, Ads MCP server, block creating campaigns and editing budgets. This needs full control of the business portfolio and may not be shown to you yet.
+2. The agent lists the tools it sees first, uses only names from connect/look-only-tools.json (allow list), and never calls a name from the block list.
+3. If it cannot confirm that write tools are blocked (Tool control or Meta rule), it stops and you use the file way.
 
 ## Limits
 
-- Some ad accounts are not available for the connector. Reconnecting will not change that.
-- We found no scheduled-task support proven for Meta tools in ChatGPT. Do not promise that.
+- Some ad accounts are not available to the connector. Reconnecting does not change that.
+- OpenAI says deep research can use custom apps for read actions only. We found no proof that scheduled tasks work with Meta tools.

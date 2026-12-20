@@ -58,11 +58,17 @@ Export a report once a week, say yes or no, click in Ads Manager. That's it.
 
 ## How it connects
 
-| You use | Way in |
-|---|---|
-| Codex with Astra | [Exported file](connect/export-file.md) |
-| Claude | Exported file, or [Meta's official connector](connect/claude.md) |
-| ChatGPT | Exported file, or the connector [on some plans](connect/chatgpt.md) |
+The exported file is the default. The look-only connection to Meta's own connector is the second mode, and it is optional. Details and plans were read from the vendor pages on 20 Dec 2026. We did not test it on a live account.
+
+| You use | Exported file | Look-only connector |
+|---|---|---|
+| Claude | Every plan | Plans with custom connectors: Free (one connector), Pro, Max, Ultra, Team, Enterprise per Claude's page. [Steps](connect/claude.md) |
+| ChatGPT | Every plan | Business and Enterprise/Edu on web per OpenAI. Plus and Pro are not named, do not count on it. [Steps](connect/chatgpt.md) |
+| Codex | Every plan | Advanced, sign-in problems reported. [Steps](connect/codex-advanced.md) |
+
+Cost: Meta says there is no additional cost from Meta to connect, and your AI tool's own subscription terms still apply. Neither OpenAI's nor Claude's connector pages name a price. The exported file is free.
+
+Look-only is enforced by [one allow list and one block list](connect/look-only-tools.json). The agent lists the tools it sees, uses only allowed names, and stops if it cannot confirm that write tools are blocked.
 
 ## What it can't do
 

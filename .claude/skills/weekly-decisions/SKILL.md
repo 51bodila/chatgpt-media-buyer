@@ -10,7 +10,7 @@ description: Use once a week, or when the owner gives an Ads Manager export or a
 - rules/safety.md and rules/rules-of-thumb.md
 
 ## Steps
-1. Get the files. Ask for two ad-level exports: the last 7 full days and the 7 days before. If the owner doesn't know how, walk them through connect/export-file.md. With one file the fatigue check is skipped. If the official connector is on, read the same numbers with read tools and save them to my-business/exports/ as a csv with the column names from connect/export-file.md.
+1. Get the files. Ask for two ad-level exports: the last 7 full days and the 7 days before. If the owner doesn't know how, walk them through connect/export-file.md. With one file the fatigue check is skipped. The connector is optional and look only (connect/claude.md). Before you use it: list the tools you see, compare them with connect/look-only-tools.json, call only names from the allow list, and never call a name from the block list. If you cannot confirm that write tools are blocked (the tools are missing from your list, or the owner confirms Meta's rule or the app's tool control blocks them), stop and ask for the file. If it is confirmed, read the same numbers with allowed tools and save them to my-business/exports/ as a csv with the column names from connect/export-file.md.
 2. Ask two things in one message: how many orders (or leads) the shop really had in those days from all sources, and what changed (price, stock, sale, site, ads edited).
 3. Run:
    `python scripts/media_buyer.py week FILE --previous OLDER_FILE --store-orders N`

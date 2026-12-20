@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Astra 6.3 for meta.ads. F*ck media buyers. Your ChatGPT runs the ads. Icons of Facebook, Instagram, WhatsApp, Messenger and Threads around the title." src="assets/hero.jpg" width="100%">
+  <img alt="Astra 6.3 for meta.ads. Your ChatGPT runs the ads. F*ck media buyers. Icons of Facebook, Instagram, WhatsApp, Messenger and Threads around the title." src="assets/hero.png" width="100%">
 </p>
 
 <h1 align="center">ChatGPT Media Buyer</h1>

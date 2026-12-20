@@ -43,7 +43,6 @@ No ad account connection needed. One exported file is enough. More help: [START-
   </picture>
 </p>
 
-
 From the demo shop (made-up numbers):
 
 > **1. PAUSE: Plain product photo**
@@ -91,14 +90,6 @@ Export a report once a week, say yes or no, click in Ads Manager. That's it.
 - It never asks for passwords, tokens or cards.
 
 ## How it connects
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ways-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/ways-light.png">
-    <img alt="The three apps and their two ways in: Claude, ChatGPT and Codex can all use the exported file on every plan; the look-only connector depends on the plan, and Plus and Pro in ChatGPT are not named by OpenAI." src="assets/ways-light.png" width="100%">
-  </picture>
-</p>
 
 The exported file is the default. The look-only connection to Meta's own connector is the second mode, and it is optional. It follows Meta's official documentation, read on 20 Dec 2026.
 

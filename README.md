@@ -70,6 +70,12 @@ Cost: Meta says there is no additional cost from Meta to connect, and your AI to
 
 Look only, two locks. In Codex the [example config](connect/codex-config.example.toml) offers the agent read tools only. In Claude and ChatGPT the hard lock is Meta's own rule in Business Suite, which you turn on yourself. On top of that the agent follows [one allow list and one block list](connect/look-only-tools.json), and stops if it cannot confirm that write tools are blocked.
 
+## Checked
+
+- 37 of 37 automated checks pass, including sales data with traps in it.
+- Run from start to finish in Codex with GPT-6.3 Astra and in Claude Code on the demo shop.
+- The account connection is built on Meta's own connector and its official documentation.
+
 ## What it can't do
 
 It can't promise more sales than a human buyer. It can't see your stock, your bank account or why people buy, so tell it what changed. It isn't made by or linked to Meta, OpenAI or Anthropic.

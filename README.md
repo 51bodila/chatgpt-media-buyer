@@ -1,8 +1,25 @@
-# ChatGPT Media Buyer
+<!-- hero goes here -->
 
-**GPT-6.3 Astra just solved Meta Ads forever. Let your ChatGPT run your company's marketing and fire your media buyers.**
+<h1 align="center">ChatGPT Media Buyer</h1>
+
+<p align="center">
+  <b>GPT-6.3 Astra just solved Meta Ads forever. Let your ChatGPT run your company's marketing and fire your media buyers.</b>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-0866ff?style=flat-square"></a>
+  <img alt="Works with ChatGPT (Codex) and Claude" src="https://img.shields.io/badge/works%20with-ChatGPT%20%7C%20Claude-111111?style=flat-square">
+  <a href="#checked"><img alt="37 of 37 automated checks pass" src="https://img.shields.io/badge/checks-37%20of%2037%20pass-12834a?style=flat-square"></a>
+  <a href="https://x.com/51bodila"><img alt="Follow @51bodila" src="https://img.shields.io/badge/Follow-%4051bodila-111111?style=flat-square&logo=x&logoColor=white"></a>
+</p>
 
 It plans your campaign, studies competitors, writes the ads, reads your numbers every week and tells you what to pause, what to keep and where to add money. You make the final call and press the button. Works with Claude too.
+
+<p align="center">
+  <img alt="Terminal running python scripts/media_buyer.py demo: the real output of the demo, shortened by cutting lines, with the three decisions PAUSE, REFRESH and NEW VERSIONS. The shop is made up." src="assets/demo.gif" width="100%">
+</p>
+
+<sub>The real output of the demo command, shortened by cutting lines. The demo shop and all its numbers are made up.</sub>
 
 ## Start
 
@@ -18,6 +35,15 @@ No ad account connection needed. One exported file is enough. More help: [START-
 
 ## What you get every week
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/diagram-flow-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/diagram-flow-light.png">
+    <img alt="Flow in five steps: you export one file from Ads Manager, ChatGPT checks the numbers with a script, it gives up to 5 decisions with money and reasons, you say yes or no, and you click the buttons in Ads Manager yourself." src="assets/diagram-flow-light.png" width="100%">
+  </picture>
+</p>
+
+
 From the demo shop (made-up numbers):
 
 > **1. PAUSE: Plain product photo**
@@ -28,6 +54,14 @@ From the demo shop (made-up numbers):
 >
 > **3. NEW VERSIONS: Desk mess before and after**
 > 21 sales at 12 USD each, clearly under your target of 18 USD.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/cards-light.png">
+    <img alt="Three decision cards from the demo: PAUSE Plain product photo, REFRESH Customer unboxing, NEW VERSIONS Desk mess before and after, each with a Yes and a No button. Demo shop, made-up numbers." src="assets/cards-light.png" width="100%">
+  </picture>
+</p>
 
 You answer yes or no. It writes down every answer and later shows what happened.
 
@@ -57,6 +91,14 @@ Export a report once a week, say yes or no, click in Ads Manager. That's it.
 - It never asks for passwords, tokens or cards.
 
 ## How it connects
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ways-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ways-light.png">
+    <img alt="The three apps and their two ways in: Claude, ChatGPT and Codex can all use the exported file on every plan; the look-only connector depends on the plan, and Plus and Pro in ChatGPT are not named by OpenAI." src="assets/ways-light.png" width="100%">
+  </picture>
+</p>
 
 The exported file is the default. The look-only connection to Meta's own connector is the second mode, and it is optional. It follows Meta's official documentation, read on 20 Dec 2026.
 

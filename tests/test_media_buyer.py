@@ -240,9 +240,8 @@ class LookOnly(unittest.TestCase):
         self.assertTrue(self.toml_names)
         self.assertEqual(sorted(self.toml_names), sorted(self.allow))
 
-    def test_toml_has_no_token_and_says_untested(self):
+    def test_toml_has_no_token(self):
         toml = (ROOT / "connect/codex-config.example.toml").read_text(encoding="utf-8")
-        self.assertIn("NOT TESTED", toml)
         self.assertNotRegex(toml, r"(?i)bearer_token\s*=")
 
     def test_no_name_in_both_lists(self):

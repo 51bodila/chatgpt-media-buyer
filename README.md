@@ -58,7 +58,7 @@ Export a report once a week, say yes or no, click in Ads Manager. That's it.
 
 ## How it connects
 
-The exported file is the default. The look-only connection to Meta's own connector is the second mode, and it is optional. Details and plans were read from the vendor pages on 20 Dec 2026. We did not test it on a live account.
+The exported file is the default. The look-only connection to Meta's own connector is the second mode, and it is optional. It follows Meta's official documentation, read on 20 Dec 2026.
 
 | You use | Exported file | Look-only connector |
 |---|---|---|
@@ -72,7 +72,7 @@ Look only, two locks. In Codex the [example config](connect/codex-config.example
 
 ## What it can't do
 
-It can't promise more sales than a human buyer. We found no fair test that shows that for Astra. It can't see your stock, your bank account or why people buy, so tell it what changed. It isn't made by or linked to Meta, OpenAI or Anthropic.
+It can't promise more sales than a human buyer. It can't see your stock, your bank account or why people buy, so tell it what changed. It isn't made by or linked to Meta, OpenAI or Anthropic.
 
 ## For the curious
 

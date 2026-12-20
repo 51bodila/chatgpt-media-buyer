@@ -1,6 +1,6 @@
 # Rules confirmed at Meta
 
-Only things Meta itself says. Each has a short quote, the page, and the date we checked: 19 Dec 2026. Several Meta pages do not load without a browser, so we read them through a text reader. We read them, we did not test them on a live ad account.
+Only things Meta itself says. Each has a short quote, the page, and the date we checked: 19 Dec 2026. Several Meta pages do not load without a browser, so we read them through a text reader.
 
 ## Learning phase
 

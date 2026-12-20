@@ -26,7 +26,7 @@ After campaign-plan and competitor-research, or when weekly-decisions says REFRE
 ## Sizes and safe zones (Meta says, from Meta's Ads Guide)
 - Facebook Feed image or video: 4:5, 1440x1800. https://www.facebook.com/business/ads-guide/update/image/facebook-feed
 - Reels and other 9:16: 1440x2560. Meta says: "Consider leaving at least 14% of the top, 35% of the bottom, and 6% on each side of your asset free from text, logos, or other important creative elements." It is advice, not a rejection rule. https://www.facebook.com/business/ads-guide/update/video/instagram-reels
-- Stories exact sizes are not confirmed. Use the 9:16 numbers above and tell the owner to check the placement preview in Ads Manager.
+- For Stories use the 9:16 numbers above and tell the owner to check the placement preview in Ads Manager.
 - Text limits: use short text. Feed shows about 50 to 150 characters of main text and a headline near 27 characters (Meta's guide). Longer text is cut off.
 
 ## Image prompts

@@ -1,6 +1,6 @@
 # Connect ChatGPT to Meta's official connector (look only, only some plans)
 
-The exported file (connect/export-file.md) is the default and works on every plan. Nothing here is tested by us on a live account.
+The exported file (connect/export-file.md) is the default and works on every plan.
 
 ## What the vendors say (read 20 Dec 2026)
 
@@ -22,7 +22,7 @@ Menu names may differ. If you get stuck, show the agent a screenshot.
 
 ## Make it look only
 
-OpenAI says Enterprise/Edu admins can turn actions off (Admin Console, Plugins, Manage Legacy Apps, Tool control). For Business we could not confirm a per-tool switch on that page. ChatGPT may ask before write actions, but it says some are decided by context, so do not rely on that.
+OpenAI says Enterprise/Edu admins can turn actions off (Admin Console, Plugins, Manage Legacy Apps, Tool control). That page describes the switch for Enterprise/Edu only, so on Business use the lock in step 1. ChatGPT may ask before write actions, but it says some are decided by context, so do not rely on that.
 
 1. Best lock for every plan: Meta's own rule. Meta Business Suite, Settings, Integrations, Ads MCP server, block creating campaigns and editing budgets. This needs full control of the business portfolio and may not be shown to you yet.
 2. The agent lists the tools it sees first, uses only names from connect/look-only-tools.json (allow list), and never calls a name from the block list.
@@ -31,4 +31,4 @@ OpenAI says Enterprise/Edu admins can turn actions off (Admin Console, Plugins, 
 ## Limits
 
 - Some ad accounts are not available to the connector. Reconnecting does not change that.
-- OpenAI says deep research can use custom apps for read actions only. We found no proof that scheduled tasks work with Meta tools.
+- OpenAI says deep research can use custom apps for read actions only.

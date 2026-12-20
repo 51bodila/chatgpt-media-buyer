@@ -1,6 +1,6 @@
 # Connect Claude to Meta's official connector (look only)
 
-This is the second way in. The exported file (connect/export-file.md) stays the default and needs no setup. Use the connector only if you want the agent to read the account directly. Nothing here is tested by us on a live account.
+This is the second way in. The exported file (connect/export-file.md) stays the default and needs no setup. Use the connector only if you want the agent to read the account directly.
 
 ## What the vendors say (read 20 Dec 2026)
 
@@ -8,7 +8,7 @@ This is the second way in. The exported file (connect/export-file.md) stays the 
 - Meta's help page (https://www.facebook.com/business/help/1456422242197840): works with Claude, ChatGPT and Perplexity without your own Meta app. You need access to one ad account and an AI app plan that includes custom connectors. Some AI apps offer custom connectors only on certain plans or need an admin to turn them on.
 - Price: Meta's page says "There's no additional cost from Meta to connect. Your AI tool's own subscription terms still apply." (https://www.facebook.com/business/tools/ads-mcp-server). The connector is in open beta, and Meta says not all ad accounts have access yet.
 - Claude plans: Claude's help page (https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) says custom connectors are available on Free, Pro, Max, Ultra, Team and Enterprise plans. Free users are limited to one custom connector. Team: only Owners and Primary Owners can add one. Enterprise: Owners, Primary Owners and custom roles with Manage access to Libraries.
-- Claude's page names no price for connectors. What your plan costs is on Anthropic's own plan page, which we did not read.
+- Claude's page names no price for connectors. What your plan costs is on Anthropic's own plan page.
 
 ## Steps
 

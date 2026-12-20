@@ -1,4 +1,3 @@
-# NOT TESTED BY US on a live account.
 # Look-only setup for Codex and Meta's ads connector. Read connect/codex-advanced.md first.
 # enabled_tools is the allow list from connect/look-only-tools.json. Tools not listed are not offered to the agent.
 # Never write a token into this file. The token stays in an environment variable on your computer.

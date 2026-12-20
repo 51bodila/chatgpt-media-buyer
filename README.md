@@ -12,7 +12,7 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-0866ff?style=flat-square"></a>
   <img alt="Works with ChatGPT (Codex) and Claude" src="https://img.shields.io/badge/works%20with-ChatGPT%20%7C%20Claude-111111?style=flat-square">
   <a href="#checked"><img alt="37 of 37 automated checks pass" src="https://img.shields.io/badge/checks-37%20of%2037%20pass-12834a?style=flat-square"></a>
-  <a href="https://x.com/51bodila"><img alt="Follow @51bodila" src="https://img.shields.io/badge/Follow-%4051bodila-111111?style=flat-square&logo=x&logoColor=white"></a>
+  <a href="https://x.com/0xCodila"><img alt="Follow @0xCodila" src="https://img.shields.io/badge/Follow-%400xCodila-111111?style=flat-square&logo=x&logoColor=white"></a>
 </p>
 
 It plans your campaign, studies competitors, writes the ads, reads your numbers every week and tells you what to pause, what to keep and where to add money. You make the final call and press the button. Works with Claude too.
